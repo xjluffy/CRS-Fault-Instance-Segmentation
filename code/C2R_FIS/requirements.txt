@@ -1,0 +1,5 @@
+# C2R-FIS 优先使用现有 fault3p 环境；这些依赖不单独锁版本。
+torch
+numpy
+scipy
+scikit-learn

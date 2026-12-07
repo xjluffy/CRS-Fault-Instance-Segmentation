@@ -1,0 +1,1321 @@
+{
+  "schema_version": 2,
+  "random_seed": 2025,
+  "volume_shape": [
+    128,
+    128,
+    128
+  ],
+  "dtype": "float32",
+  "background_label": 0,
+  "source_mapping": {
+    "pseudo_a": "RANSAC",
+    "pseudo_b": "MC-DBRG",
+    "clean": "manual_correction"
+  },
+  "split_method": {
+    "name": "fixed_sequential_manual_clean_holdout",
+    "shuffle": false,
+    "train_range": [
+      "syn_0000",
+      "syn_0179"
+    ],
+    "validation_range": [
+      "syn_0180",
+      "syn_0199"
+    ],
+    "test_range": [
+      "syn_0200",
+      "syn_0219"
+    ],
+    "reason": "user_confirmed_manual_clean_split"
+  },
+  "splits": {
+    "train": [
+      {
+        "sample_id": "syn_0000",
+        "binary": "binary/syn_0000.dat",
+        "pseudo_a": "pseudo_a/syn_0000.dat",
+        "pseudo_b": "pseudo_b/syn_0000.dat"
+      },
+      {
+        "sample_id": "syn_0001",
+        "binary": "binary/syn_0001.dat",
+        "pseudo_a": "pseudo_a/syn_0001.dat",
+        "pseudo_b": "pseudo_b/syn_0001.dat"
+      },
+      {
+        "sample_id": "syn_0002",
+        "binary": "binary/syn_0002.dat",
+        "pseudo_a": "pseudo_a/syn_0002.dat",
+        "pseudo_b": "pseudo_b/syn_0002.dat"
+      },
+      {
+        "sample_id": "syn_0003",
+        "binary": "binary/syn_0003.dat",
+        "pseudo_a": "pseudo_a/syn_0003.dat",
+        "pseudo_b": "pseudo_b/syn_0003.dat"
+      },
+      {
+        "sample_id": "syn_0004",
+        "binary": "binary/syn_0004.dat",
+        "pseudo_a": "pseudo_a/syn_0004.dat",
+        "pseudo_b": "pseudo_b/syn_0004.dat"
+      },
+      {
+        "sample_id": "syn_0005",
+        "binary": "binary/syn_0005.dat",
+        "pseudo_a": "pseudo_a/syn_0005.dat",
+        "pseudo_b": "pseudo_b/syn_0005.dat"
+      },
+      {
+        "sample_id": "syn_0006",
+        "binary": "binary/syn_0006.dat",
+        "pseudo_a": "pseudo_a/syn_0006.dat",
+        "pseudo_b": "pseudo_b/syn_0006.dat"
+      },
+      {
+        "sample_id": "syn_0007",
+        "binary": "binary/syn_0007.dat",
+        "pseudo_a": "pseudo_a/syn_0007.dat",
+        "pseudo_b": "pseudo_b/syn_0007.dat"
+      },
+      {
+        "sample_id": "syn_0008",
+        "binary": "binary/syn_0008.dat",
+        "pseudo_a": "pseudo_a/syn_0008.dat",
+        "pseudo_b": "pseudo_b/syn_0008.dat"
+      },
+      {
+        "sample_id": "syn_0009",
+        "binary": "binary/syn_0009.dat",
+        "pseudo_a": "pseudo_a/syn_0009.dat",
+        "pseudo_b": "pseudo_b/syn_0009.dat"
+      },
+      {
+        "sample_id": "syn_0010",
+        "binary": "binary/syn_0010.dat",
+        "pseudo_a": "pseudo_a/syn_0010.dat",
+        "pseudo_b": "pseudo_b/syn_0010.dat"
+      },
+      {
+        "sample_id": "syn_0011",
+        "binary": "binary/syn_0011.dat",
+        "pseudo_a": "pseudo_a/syn_0011.dat",
+        "pseudo_b": "pseudo_b/syn_0011.dat"
+      },
+      {
+        "sample_id": "syn_0012",
+        "binary": "binary/syn_0012.dat",
+        "pseudo_a": "pseudo_a/syn_0012.dat",
+        "pseudo_b": "pseudo_b/syn_0012.dat"
+      },
+      {
+        "sample_id": "syn_0013",
+        "binary": "binary/syn_0013.dat",
+        "pseudo_a": "pseudo_a/syn_0013.dat",
+        "pseudo_b": "pseudo_b/syn_0013.dat"
+      },
+      {
+        "sample_id": "syn_0014",
+        "binary": "binary/syn_0014.dat",
+        "pseudo_a": "pseudo_a/syn_0014.dat",
+        "pseudo_b": "pseudo_b/syn_0014.dat"
+      },
+      {
+        "sample_id": "syn_0015",
+        "binary": "binary/syn_0015.dat",
+        "pseudo_a": "pseudo_a/syn_0015.dat",
+        "pseudo_b": "pseudo_b/syn_0015.dat"
+      },
+      {
+        "sample_id": "syn_0016",
+        "binary": "binary/syn_0016.dat",
+        "pseudo_a": "pseudo_a/syn_0016.dat",
+        "pseudo_b": "pseudo_b/syn_0016.dat"
+      },
+      {
+        "sample_id": "syn_0017",
+        "binary": "binary/syn_0017.dat",
+        "pseudo_a": "pseudo_a/syn_0017.dat",
+        "pseudo_b": "pseudo_b/syn_0017.dat"
+      },
+      {
+        "sample_id": "syn_0018",
+        "binary": "binary/syn_0018.dat",
+        "pseudo_a": "pseudo_a/syn_0018.dat",
+        "pseudo_b": "pseudo_b/syn_0018.dat"
+      },
+      {
+        "sample_id": "syn_0019",
+        "binary": "binary/syn_0019.dat",
+        "pseudo_a": "pseudo_a/syn_0019.dat",
+        "pseudo_b": "pseudo_b/syn_0019.dat"
+      },
+      {
+        "sample_id": "syn_0020",
+        "binary": "binary/syn_0020.dat",
+        "pseudo_a": "pseudo_a/syn_0020.dat",
+        "pseudo_b": "pseudo_b/syn_0020.dat"
+      },
+      {
+        "sample_id": "syn_0021",
+        "binary": "binary/syn_0021.dat",
+        "pseudo_a": "pseudo_a/syn_0021.dat",
+        "pseudo_b": "pseudo_b/syn_0021.dat"
+      },
+      {
+        "sample_id": "syn_0022",
+        "binary": "binary/syn_0022.dat",
+        "pseudo_a": "pseudo_a/syn_0022.dat",
+        "pseudo_b": "pseudo_b/syn_0022.dat"
+      },
+      {
+        "sample_id": "syn_0023",
+        "binary": "binary/syn_0023.dat",
+        "pseudo_a": "pseudo_a/syn_0023.dat",
+        "pseudo_b": "pseudo_b/syn_0023.dat"
+      },
+      {
+        "sample_id": "syn_0024",
+        "binary": "binary/syn_0024.dat",
+        "pseudo_a": "pseudo_a/syn_0024.dat",
+        "pseudo_b": "pseudo_b/syn_0024.dat"
+      },
+      {
+        "sample_id": "syn_0025",
+        "binary": "binary/syn_0025.dat",
+        "pseudo_a": "pseudo_a/syn_0025.dat",
+        "pseudo_b": "pseudo_b/syn_0025.dat"
+      },
+      {
+        "sample_id": "syn_0026",
+        "binary": "binary/syn_0026.dat",
+        "pseudo_a": "pseudo_a/syn_0026.dat",
+        "pseudo_b": "pseudo_b/syn_0026.dat"
+      },
+      {
+        "sample_id": "syn_0027",
+        "binary": "binary/syn_0027.dat",
+        "pseudo_a": "pseudo_a/syn_0027.dat",
+        "pseudo_b": "pseudo_b/syn_0027.dat"
+      },
+      {
+        "sample_id": "syn_0028",
+        "binary": "binary/syn_0028.dat",
+        "pseudo_a": "pseudo_a/syn_0028.dat",
+        "pseudo_b": "pseudo_b/syn_0028.dat"
+      },
+      {
+        "sample_id": "syn_0029",
+        "binary": "binary/syn_0029.dat",
+        "pseudo_a": "pseudo_a/syn_0029.dat",
+        "pseudo_b": "pseudo_b/syn_0029.dat"
+      },
+      {
+        "sample_id": "syn_0030",
+        "binary": "binary/syn_0030.dat",
+        "pseudo_a": "pseudo_a/syn_0030.dat",
+        "pseudo_b": "pseudo_b/syn_0030.dat"
+      },
+      {
+        "sample_id": "syn_0031",
+        "binary": "binary/syn_0031.dat",
+        "pseudo_a": "pseudo_a/syn_0031.dat",
+        "pseudo_b": "pseudo_b/syn_0031.dat"
+      },
+      {
+        "sample_id": "syn_0032",
+        "binary": "binary/syn_0032.dat",
+        "pseudo_a": "pseudo_a/syn_0032.dat",
+        "pseudo_b": "pseudo_b/syn_0032.dat"
+      },
+      {
+        "sample_id": "syn_0033",
+        "binary": "binary/syn_0033.dat",
+        "pseudo_a": "pseudo_a/syn_0033.dat",
+        "pseudo_b": "pseudo_b/syn_0033.dat"
+      },
+      {
+        "sample_id": "syn_0034",
+        "binary": "binary/syn_0034.dat",
+        "pseudo_a": "pseudo_a/syn_0034.dat",
+        "pseudo_b": "pseudo_b/syn_0034.dat"
+      },
+      {
+        "sample_id": "syn_0035",
+        "binary": "binary/syn_0035.dat",
+        "pseudo_a": "pseudo_a/syn_0035.dat",
+        "pseudo_b": "pseudo_b/syn_0035.dat"
+      },
+      {
+        "sample_id": "syn_0036",
+        "binary": "binary/syn_0036.dat",
+        "pseudo_a": "pseudo_a/syn_0036.dat",
+        "pseudo_b": "pseudo_b/syn_0036.dat"
+      },
+      {
+        "sample_id": "syn_0037",
+        "binary": "binary/syn_0037.dat",
+        "pseudo_a": "pseudo_a/syn_0037.dat",
+        "pseudo_b": "pseudo_b/syn_0037.dat"
+      },
+      {
+        "sample_id": "syn_0038",
+        "binary": "binary/syn_0038.dat",
+        "pseudo_a": "pseudo_a/syn_0038.dat",
+        "pseudo_b": "pseudo_b/syn_0038.dat"
+      },
+      {
+        "sample_id": "syn_0039",
+        "binary": "binary/syn_0039.dat",
+        "pseudo_a": "pseudo_a/syn_0039.dat",
+        "pseudo_b": "pseudo_b/syn_0039.dat"
+      },
+      {
+        "sample_id": "syn_0040",
+        "binary": "binary/syn_0040.dat",
+        "pseudo_a": "pseudo_a/syn_0040.dat",
+        "pseudo_b": "pseudo_b/syn_0040.dat"
+      },
+      {
+        "sample_id": "syn_0041",
+        "binary": "binary/syn_0041.dat",
+        "pseudo_a": "pseudo_a/syn_0041.dat",
+        "pseudo_b": "pseudo_b/syn_0041.dat"
+      },
+      {
+        "sample_id": "syn_0042",
+        "binary": "binary/syn_0042.dat",
+        "pseudo_a": "pseudo_a/syn_0042.dat",
+        "pseudo_b": "pseudo_b/syn_0042.dat"
+      },
+      {
+        "sample_id": "syn_0043",
+        "binary": "binary/syn_0043.dat",
+        "pseudo_a": "pseudo_a/syn_0043.dat",
+        "pseudo_b": "pseudo_b/syn_0043.dat"
+      },
+      {
+        "sample_id": "syn_0044",
+        "binary": "binary/syn_0044.dat",
+        "pseudo_a": "pseudo_a/syn_0044.dat",
+        "pseudo_b": "pseudo_b/syn_0044.dat"
+      },
+      {
+        "sample_id": "syn_0045",
+        "binary": "binary/syn_0045.dat",
+        "pseudo_a": "pseudo_a/syn_0045.dat",
+        "pseudo_b": "pseudo_b/syn_0045.dat"
+      },
+      {
+        "sample_id": "syn_0046",
+        "binary": "binary/syn_0046.dat",
+        "pseudo_a": "pseudo_a/syn_0046.dat",
+        "pseudo_b": "pseudo_b/syn_0046.dat"
+      },
+      {
+        "sample_id": "syn_0047",
+        "binary": "binary/syn_0047.dat",
+        "pseudo_a": "pseudo_a/syn_0047.dat",
+        "pseudo_b": "pseudo_b/syn_0047.dat"
+      },
+      {
+        "sample_id": "syn_0048",
+        "binary": "binary/syn_0048.dat",
+        "pseudo_a": "pseudo_a/syn_0048.dat",
+        "pseudo_b": "pseudo_b/syn_0048.dat"
+      },
+      {
+        "sample_id": "syn_0049",
+        "binary": "binary/syn_0049.dat",
+        "pseudo_a": "pseudo_a/syn_0049.dat",
+        "pseudo_b": "pseudo_b/syn_0049.dat"
+      },
+      {
+        "sample_id": "syn_0050",
+        "binary": "binary/syn_0050.dat",
+        "pseudo_a": "pseudo_a/syn_0050.dat",
+        "pseudo_b": "pseudo_b/syn_0050.dat"
+      },
+      {
+        "sample_id": "syn_0051",
+        "binary": "binary/syn_0051.dat",
+        "pseudo_a": "pseudo_a/syn_0051.dat",
+        "pseudo_b": "pseudo_b/syn_0051.dat"
+      },
+      {
+        "sample_id": "syn_0052",
+        "binary": "binary/syn_0052.dat",
+        "pseudo_a": "pseudo_a/syn_0052.dat",
+        "pseudo_b": "pseudo_b/syn_0052.dat"
+      },
+      {
+        "sample_id": "syn_0053",
+        "binary": "binary/syn_0053.dat",
+        "pseudo_a": "pseudo_a/syn_0053.dat",
+        "pseudo_b": "pseudo_b/syn_0053.dat"
+      },
+      {
+        "sample_id": "syn_0054",
+        "binary": "binary/syn_0054.dat",
+        "pseudo_a": "pseudo_a/syn_0054.dat",
+        "pseudo_b": "pseudo_b/syn_0054.dat"
+      },
+      {
+        "sample_id": "syn_0055",
+        "binary": "binary/syn_0055.dat",
+        "pseudo_a": "pseudo_a/syn_0055.dat",
+        "pseudo_b": "pseudo_b/syn_0055.dat"
+      },
+      {
+        "sample_id": "syn_0056",
+        "binary": "binary/syn_0056.dat",
+        "pseudo_a": "pseudo_a/syn_0056.dat",
+        "pseudo_b": "pseudo_b/syn_0056.dat"
+      },
+      {
+        "sample_id": "syn_0057",
+        "binary": "binary/syn_0057.dat",
+        "pseudo_a": "pseudo_a/syn_0057.dat",
+        "pseudo_b": "pseudo_b/syn_0057.dat"
+      },
+      {
+        "sample_id": "syn_0058",
+        "binary": "binary/syn_0058.dat",
+        "pseudo_a": "pseudo_a/syn_0058.dat",
+        "pseudo_b": "pseudo_b/syn_0058.dat"
+      },
+      {
+        "sample_id": "syn_0059",
+        "binary": "binary/syn_0059.dat",
+        "pseudo_a": "pseudo_a/syn_0059.dat",
+        "pseudo_b": "pseudo_b/syn_0059.dat"
+      },
+      {
+        "sample_id": "syn_0060",
+        "binary": "binary/syn_0060.dat",
+        "pseudo_a": "pseudo_a/syn_0060.dat",
+        "pseudo_b": "pseudo_b/syn_0060.dat"
+      },
+      {
+        "sample_id": "syn_0061",
+        "binary": "binary/syn_0061.dat",
+        "pseudo_a": "pseudo_a/syn_0061.dat",
+        "pseudo_b": "pseudo_b/syn_0061.dat"
+      },
+      {
+        "sample_id": "syn_0062",
+        "binary": "binary/syn_0062.dat",
+        "pseudo_a": "pseudo_a/syn_0062.dat",
+        "pseudo_b": "pseudo_b/syn_0062.dat"
+      },
+      {
+        "sample_id": "syn_0063",
+        "binary": "binary/syn_0063.dat",
+        "pseudo_a": "pseudo_a/syn_0063.dat",
+        "pseudo_b": "pseudo_b/syn_0063.dat"
+      },
+      {
+        "sample_id": "syn_0064",
+        "binary": "binary/syn_0064.dat",
+        "pseudo_a": "pseudo_a/syn_0064.dat",
+        "pseudo_b": "pseudo_b/syn_0064.dat"
+      },
+      {
+        "sample_id": "syn_0065",
+        "binary": "binary/syn_0065.dat",
+        "pseudo_a": "pseudo_a/syn_0065.dat",
+        "pseudo_b": "pseudo_b/syn_0065.dat"
+      },
+      {
+        "sample_id": "syn_0066",
+        "binary": "binary/syn_0066.dat",
+        "pseudo_a": "pseudo_a/syn_0066.dat",
+        "pseudo_b": "pseudo_b/syn_0066.dat"
+      },
+      {
+        "sample_id": "syn_0067",
+        "binary": "binary/syn_0067.dat",
+        "pseudo_a": "pseudo_a/syn_0067.dat",
+        "pseudo_b": "pseudo_b/syn_0067.dat"
+      },
+      {
+        "sample_id": "syn_0068",
+        "binary": "binary/syn_0068.dat",
+        "pseudo_a": "pseudo_a/syn_0068.dat",
+        "pseudo_b": "pseudo_b/syn_0068.dat"
+      },
+      {
+        "sample_id": "syn_0069",
+        "binary": "binary/syn_0069.dat",
+        "pseudo_a": "pseudo_a/syn_0069.dat",
+        "pseudo_b": "pseudo_b/syn_0069.dat"
+      },
+      {
+        "sample_id": "syn_0070",
+        "binary": "binary/syn_0070.dat",
+        "pseudo_a": "pseudo_a/syn_0070.dat",
+        "pseudo_b": "pseudo_b/syn_0070.dat"
+      },
+      {
+        "sample_id": "syn_0071",
+        "binary": "binary/syn_0071.dat",
+        "pseudo_a": "pseudo_a/syn_0071.dat",
+        "pseudo_b": "pseudo_b/syn_0071.dat"
+      },
+      {
+        "sample_id": "syn_0072",
+        "binary": "binary/syn_0072.dat",
+        "pseudo_a": "pseudo_a/syn_0072.dat",
+        "pseudo_b": "pseudo_b/syn_0072.dat"
+      },
+      {
+        "sample_id": "syn_0073",
+        "binary": "binary/syn_0073.dat",
+        "pseudo_a": "pseudo_a/syn_0073.dat",
+        "pseudo_b": "pseudo_b/syn_0073.dat"
+      },
+      {
+        "sample_id": "syn_0074",
+        "binary": "binary/syn_0074.dat",
+        "pseudo_a": "pseudo_a/syn_0074.dat",
+        "pseudo_b": "pseudo_b/syn_0074.dat"
+      },
+      {
+        "sample_id": "syn_0075",
+        "binary": "binary/syn_0075.dat",
+        "pseudo_a": "pseudo_a/syn_0075.dat",
+        "pseudo_b": "pseudo_b/syn_0075.dat"
+      },
+      {
+        "sample_id": "syn_0076",
+        "binary": "binary/syn_0076.dat",
+        "pseudo_a": "pseudo_a/syn_0076.dat",
+        "pseudo_b": "pseudo_b/syn_0076.dat"
+      },
+      {
+        "sample_id": "syn_0077",
+        "binary": "binary/syn_0077.dat",
+        "pseudo_a": "pseudo_a/syn_0077.dat",
+        "pseudo_b": "pseudo_b/syn_0077.dat"
+      },
+      {
+        "sample_id": "syn_0078",
+        "binary": "binary/syn_0078.dat",
+        "pseudo_a": "pseudo_a/syn_0078.dat",
+        "pseudo_b": "pseudo_b/syn_0078.dat"
+      },
+      {
+        "sample_id": "syn_0079",
+        "binary": "binary/syn_0079.dat",
+        "pseudo_a": "pseudo_a/syn_0079.dat",
+        "pseudo_b": "pseudo_b/syn_0079.dat"
+      },
+      {
+        "sample_id": "syn_0080",
+        "binary": "binary/syn_0080.dat",
+        "pseudo_a": "pseudo_a/syn_0080.dat",
+        "pseudo_b": "pseudo_b/syn_0080.dat"
+      },
+      {
+        "sample_id": "syn_0081",
+        "binary": "binary/syn_0081.dat",
+        "pseudo_a": "pseudo_a/syn_0081.dat",
+        "pseudo_b": "pseudo_b/syn_0081.dat"
+      },
+      {
+        "sample_id": "syn_0082",
+        "binary": "binary/syn_0082.dat",
+        "pseudo_a": "pseudo_a/syn_0082.dat",
+        "pseudo_b": "pseudo_b/syn_0082.dat"
+      },
+      {
+        "sample_id": "syn_0083",
+        "binary": "binary/syn_0083.dat",
+        "pseudo_a": "pseudo_a/syn_0083.dat",
+        "pseudo_b": "pseudo_b/syn_0083.dat"
+      },
+      {
+        "sample_id": "syn_0084",
+        "binary": "binary/syn_0084.dat",
+        "pseudo_a": "pseudo_a/syn_0084.dat",
+        "pseudo_b": "pseudo_b/syn_0084.dat"
+      },
+      {
+        "sample_id": "syn_0085",
+        "binary": "binary/syn_0085.dat",
+        "pseudo_a": "pseudo_a/syn_0085.dat",
+        "pseudo_b": "pseudo_b/syn_0085.dat"
+      },
+      {
+        "sample_id": "syn_0086",
+        "binary": "binary/syn_0086.dat",
+        "pseudo_a": "pseudo_a/syn_0086.dat",
+        "pseudo_b": "pseudo_b/syn_0086.dat"
+      },
+      {
+        "sample_id": "syn_0087",
+        "binary": "binary/syn_0087.dat",
+        "pseudo_a": "pseudo_a/syn_0087.dat",
+        "pseudo_b": "pseudo_b/syn_0087.dat"
+      },
+      {
+        "sample_id": "syn_0088",
+        "binary": "binary/syn_0088.dat",
+        "pseudo_a": "pseudo_a/syn_0088.dat",
+        "pseudo_b": "pseudo_b/syn_0088.dat"
+      },
+      {
+        "sample_id": "syn_0089",
+        "binary": "binary/syn_0089.dat",
+        "pseudo_a": "pseudo_a/syn_0089.dat",
+        "pseudo_b": "pseudo_b/syn_0089.dat"
+      },
+      {
+        "sample_id": "syn_0090",
+        "binary": "binary/syn_0090.dat",
+        "pseudo_a": "pseudo_a/syn_0090.dat",
+        "pseudo_b": "pseudo_b/syn_0090.dat"
+      },
+      {
+        "sample_id": "syn_0091",
+        "binary": "binary/syn_0091.dat",
+        "pseudo_a": "pseudo_a/syn_0091.dat",
+        "pseudo_b": "pseudo_b/syn_0091.dat"
+      },
+      {
+        "sample_id": "syn_0092",
+        "binary": "binary/syn_0092.dat",
+        "pseudo_a": "pseudo_a/syn_0092.dat",
+        "pseudo_b": "pseudo_b/syn_0092.dat"
+      },
+      {
+        "sample_id": "syn_0093",
+        "binary": "binary/syn_0093.dat",
+        "pseudo_a": "pseudo_a/syn_0093.dat",
+        "pseudo_b": "pseudo_b/syn_0093.dat"
+      },
+      {
+        "sample_id": "syn_0094",
+        "binary": "binary/syn_0094.dat",
+        "pseudo_a": "pseudo_a/syn_0094.dat",
+        "pseudo_b": "pseudo_b/syn_0094.dat"
+      },
+      {
+        "sample_id": "syn_0095",
+        "binary": "binary/syn_0095.dat",
+        "pseudo_a": "pseudo_a/syn_0095.dat",
+        "pseudo_b": "pseudo_b/syn_0095.dat"
+      },
+      {
+        "sample_id": "syn_0096",
+        "binary": "binary/syn_0096.dat",
+        "pseudo_a": "pseudo_a/syn_0096.dat",
+        "pseudo_b": "pseudo_b/syn_0096.dat"
+      },
+      {
+        "sample_id": "syn_0097",
+        "binary": "binary/syn_0097.dat",
+        "pseudo_a": "pseudo_a/syn_0097.dat",
+        "pseudo_b": "pseudo_b/syn_0097.dat"
+      },
+      {
+        "sample_id": "syn_0098",
+        "binary": "binary/syn_0098.dat",
+        "pseudo_a": "pseudo_a/syn_0098.dat",
+        "pseudo_b": "pseudo_b/syn_0098.dat"
+      },
+      {
+        "sample_id": "syn_0099",
+        "binary": "binary/syn_0099.dat",
+        "pseudo_a": "pseudo_a/syn_0099.dat",
+        "pseudo_b": "pseudo_b/syn_0099.dat"
+      },
+      {
+        "sample_id": "syn_0100",
+        "binary": "binary/syn_0100.dat",
+        "pseudo_a": "pseudo_a/syn_0100.dat",
+        "pseudo_b": "pseudo_b/syn_0100.dat"
+      },
+      {
+        "sample_id": "syn_0101",
+        "binary": "binary/syn_0101.dat",
+        "pseudo_a": "pseudo_a/syn_0101.dat",
+        "pseudo_b": "pseudo_b/syn_0101.dat"
+      },
+      {
+        "sample_id": "syn_0102",
+        "binary": "binary/syn_0102.dat",
+        "pseudo_a": "pseudo_a/syn_0102.dat",
+        "pseudo_b": "pseudo_b/syn_0102.dat"
+      },
+      {
+        "sample_id": "syn_0103",
+        "binary": "binary/syn_0103.dat",
+        "pseudo_a": "pseudo_a/syn_0103.dat",
+        "pseudo_b": "pseudo_b/syn_0103.dat"
+      },
+      {
+        "sample_id": "syn_0104",
+        "binary": "binary/syn_0104.dat",
+        "pseudo_a": "pseudo_a/syn_0104.dat",
+        "pseudo_b": "pseudo_b/syn_0104.dat"
+      },
+      {
+        "sample_id": "syn_0105",
+        "binary": "binary/syn_0105.dat",
+        "pseudo_a": "pseudo_a/syn_0105.dat",
+        "pseudo_b": "pseudo_b/syn_0105.dat"
+      },
+      {
+        "sample_id": "syn_0106",
+        "binary": "binary/syn_0106.dat",
+        "pseudo_a": "pseudo_a/syn_0106.dat",
+        "pseudo_b": "pseudo_b/syn_0106.dat"
+      },
+      {
+        "sample_id": "syn_0107",
+        "binary": "binary/syn_0107.dat",
+        "pseudo_a": "pseudo_a/syn_0107.dat",
+        "pseudo_b": "pseudo_b/syn_0107.dat"
+      },
+      {
+        "sample_id": "syn_0108",
+        "binary": "binary/syn_0108.dat",
+        "pseudo_a": "pseudo_a/syn_0108.dat",
+        "pseudo_b": "pseudo_b/syn_0108.dat"
+      },
+      {
+        "sample_id": "syn_0109",
+        "binary": "binary/syn_0109.dat",
+        "pseudo_a": "pseudo_a/syn_0109.dat",
+        "pseudo_b": "pseudo_b/syn_0109.dat"
+      },
+      {
+        "sample_id": "syn_0110",
+        "binary": "binary/syn_0110.dat",
+        "pseudo_a": "pseudo_a/syn_0110.dat",
+        "pseudo_b": "pseudo_b/syn_0110.dat"
+      },
+      {
+        "sample_id": "syn_0111",
+        "binary": "binary/syn_0111.dat",
+        "pseudo_a": "pseudo_a/syn_0111.dat",
+        "pseudo_b": "pseudo_b/syn_0111.dat"
+      },
+      {
+        "sample_id": "syn_0112",
+        "binary": "binary/syn_0112.dat",
+        "pseudo_a": "pseudo_a/syn_0112.dat",
+        "pseudo_b": "pseudo_b/syn_0112.dat"
+      },
+      {
+        "sample_id": "syn_0113",
+        "binary": "binary/syn_0113.dat",
+        "pseudo_a": "pseudo_a/syn_0113.dat",
+        "pseudo_b": "pseudo_b/syn_0113.dat"
+      },
+      {
+        "sample_id": "syn_0114",
+        "binary": "binary/syn_0114.dat",
+        "pseudo_a": "pseudo_a/syn_0114.dat",
+        "pseudo_b": "pseudo_b/syn_0114.dat"
+      },
+      {
+        "sample_id": "syn_0115",
+        "binary": "binary/syn_0115.dat",
+        "pseudo_a": "pseudo_a/syn_0115.dat",
+        "pseudo_b": "pseudo_b/syn_0115.dat"
+      },
+      {
+        "sample_id": "syn_0116",
+        "binary": "binary/syn_0116.dat",
+        "pseudo_a": "pseudo_a/syn_0116.dat",
+        "pseudo_b": "pseudo_b/syn_0116.dat"
+      },
+      {
+        "sample_id": "syn_0117",
+        "binary": "binary/syn_0117.dat",
+        "pseudo_a": "pseudo_a/syn_0117.dat",
+        "pseudo_b": "pseudo_b/syn_0117.dat"
+      },
+      {
+        "sample_id": "syn_0118",
+        "binary": "binary/syn_0118.dat",
+        "pseudo_a": "pseudo_a/syn_0118.dat",
+        "pseudo_b": "pseudo_b/syn_0118.dat"
+      },
+      {
+        "sample_id": "syn_0119",
+        "binary": "binary/syn_0119.dat",
+        "pseudo_a": "pseudo_a/syn_0119.dat",
+        "pseudo_b": "pseudo_b/syn_0119.dat"
+      },
+      {
+        "sample_id": "syn_0120",
+        "binary": "binary/syn_0120.dat",
+        "pseudo_a": "pseudo_a/syn_0120.dat",
+        "pseudo_b": "pseudo_b/syn_0120.dat"
+      },
+      {
+        "sample_id": "syn_0121",
+        "binary": "binary/syn_0121.dat",
+        "pseudo_a": "pseudo_a/syn_0121.dat",
+        "pseudo_b": "pseudo_b/syn_0121.dat"
+      },
+      {
+        "sample_id": "syn_0122",
+        "binary": "binary/syn_0122.dat",
+        "pseudo_a": "pseudo_a/syn_0122.dat",
+        "pseudo_b": "pseudo_b/syn_0122.dat"
+      },
+      {
+        "sample_id": "syn_0123",
+        "binary": "binary/syn_0123.dat",
+        "pseudo_a": "pseudo_a/syn_0123.dat",
+        "pseudo_b": "pseudo_b/syn_0123.dat"
+      },
+      {
+        "sample_id": "syn_0124",
+        "binary": "binary/syn_0124.dat",
+        "pseudo_a": "pseudo_a/syn_0124.dat",
+        "pseudo_b": "pseudo_b/syn_0124.dat"
+      },
+      {
+        "sample_id": "syn_0125",
+        "binary": "binary/syn_0125.dat",
+        "pseudo_a": "pseudo_a/syn_0125.dat",
+        "pseudo_b": "pseudo_b/syn_0125.dat"
+      },
+      {
+        "sample_id": "syn_0126",
+        "binary": "binary/syn_0126.dat",
+        "pseudo_a": "pseudo_a/syn_0126.dat",
+        "pseudo_b": "pseudo_b/syn_0126.dat"
+      },
+      {
+        "sample_id": "syn_0127",
+        "binary": "binary/syn_0127.dat",
+        "pseudo_a": "pseudo_a/syn_0127.dat",
+        "pseudo_b": "pseudo_b/syn_0127.dat"
+      },
+      {
+        "sample_id": "syn_0128",
+        "binary": "binary/syn_0128.dat",
+        "pseudo_a": "pseudo_a/syn_0128.dat",
+        "pseudo_b": "pseudo_b/syn_0128.dat"
+      },
+      {
+        "sample_id": "syn_0129",
+        "binary": "binary/syn_0129.dat",
+        "pseudo_a": "pseudo_a/syn_0129.dat",
+        "pseudo_b": "pseudo_b/syn_0129.dat"
+      },
+      {
+        "sample_id": "syn_0130",
+        "binary": "binary/syn_0130.dat",
+        "pseudo_a": "pseudo_a/syn_0130.dat",
+        "pseudo_b": "pseudo_b/syn_0130.dat"
+      },
+      {
+        "sample_id": "syn_0131",
+        "binary": "binary/syn_0131.dat",
+        "pseudo_a": "pseudo_a/syn_0131.dat",
+        "pseudo_b": "pseudo_b/syn_0131.dat"
+      },
+      {
+        "sample_id": "syn_0132",
+        "binary": "binary/syn_0132.dat",
+        "pseudo_a": "pseudo_a/syn_0132.dat",
+        "pseudo_b": "pseudo_b/syn_0132.dat"
+      },
+      {
+        "sample_id": "syn_0133",
+        "binary": "binary/syn_0133.dat",
+        "pseudo_a": "pseudo_a/syn_0133.dat",
+        "pseudo_b": "pseudo_b/syn_0133.dat"
+      },
+      {
+        "sample_id": "syn_0134",
+        "binary": "binary/syn_0134.dat",
+        "pseudo_a": "pseudo_a/syn_0134.dat",
+        "pseudo_b": "pseudo_b/syn_0134.dat"
+      },
+      {
+        "sample_id": "syn_0135",
+        "binary": "binary/syn_0135.dat",
+        "pseudo_a": "pseudo_a/syn_0135.dat",
+        "pseudo_b": "pseudo_b/syn_0135.dat"
+      },
+      {
+        "sample_id": "syn_0136",
+        "binary": "binary/syn_0136.dat",
+        "pseudo_a": "pseudo_a/syn_0136.dat",
+        "pseudo_b": "pseudo_b/syn_0136.dat"
+      },
+      {
+        "sample_id": "syn_0137",
+        "binary": "binary/syn_0137.dat",
+        "pseudo_a": "pseudo_a/syn_0137.dat",
+        "pseudo_b": "pseudo_b/syn_0137.dat"
+      },
+      {
+        "sample_id": "syn_0138",
+        "binary": "binary/syn_0138.dat",
+        "pseudo_a": "pseudo_a/syn_0138.dat",
+        "pseudo_b": "pseudo_b/syn_0138.dat"
+      },
+      {
+        "sample_id": "syn_0139",
+        "binary": "binary/syn_0139.dat",
+        "pseudo_a": "pseudo_a/syn_0139.dat",
+        "pseudo_b": "pseudo_b/syn_0139.dat"
+      },
+      {
+        "sample_id": "syn_0140",
+        "binary": "binary/syn_0140.dat",
+        "pseudo_a": "pseudo_a/syn_0140.dat",
+        "pseudo_b": "pseudo_b/syn_0140.dat"
+      },
+      {
+        "sample_id": "syn_0141",
+        "binary": "binary/syn_0141.dat",
+        "pseudo_a": "pseudo_a/syn_0141.dat",
+        "pseudo_b": "pseudo_b/syn_0141.dat"
+      },
+      {
+        "sample_id": "syn_0142",
+        "binary": "binary/syn_0142.dat",
+        "pseudo_a": "pseudo_a/syn_0142.dat",
+        "pseudo_b": "pseudo_b/syn_0142.dat"
+      },
+      {
+        "sample_id": "syn_0143",
+        "binary": "binary/syn_0143.dat",
+        "pseudo_a": "pseudo_a/syn_0143.dat",
+        "pseudo_b": "pseudo_b/syn_0143.dat"
+      },
+      {
+        "sample_id": "syn_0144",
+        "binary": "binary/syn_0144.dat",
+        "pseudo_a": "pseudo_a/syn_0144.dat",
+        "pseudo_b": "pseudo_b/syn_0144.dat"
+      },
+      {
+        "sample_id": "syn_0145",
+        "binary": "binary/syn_0145.dat",
+        "pseudo_a": "pseudo_a/syn_0145.dat",
+        "pseudo_b": "pseudo_b/syn_0145.dat"
+      },
+      {
+        "sample_id": "syn_0146",
+        "binary": "binary/syn_0146.dat",
+        "pseudo_a": "pseudo_a/syn_0146.dat",
+        "pseudo_b": "pseudo_b/syn_0146.dat"
+      },
+      {
+        "sample_id": "syn_0147",
+        "binary": "binary/syn_0147.dat",
+        "pseudo_a": "pseudo_a/syn_0147.dat",
+        "pseudo_b": "pseudo_b/syn_0147.dat"
+      },
+      {
+        "sample_id": "syn_0148",
+        "binary": "binary/syn_0148.dat",
+        "pseudo_a": "pseudo_a/syn_0148.dat",
+        "pseudo_b": "pseudo_b/syn_0148.dat"
+      },
+      {
+        "sample_id": "syn_0149",
+        "binary": "binary/syn_0149.dat",
+        "pseudo_a": "pseudo_a/syn_0149.dat",
+        "pseudo_b": "pseudo_b/syn_0149.dat"
+      },
+      {
+        "sample_id": "syn_0150",
+        "binary": "binary/syn_0150.dat",
+        "pseudo_a": "pseudo_a/syn_0150.dat",
+        "pseudo_b": "pseudo_b/syn_0150.dat"
+      },
+      {
+        "sample_id": "syn_0151",
+        "binary": "binary/syn_0151.dat",
+        "pseudo_a": "pseudo_a/syn_0151.dat",
+        "pseudo_b": "pseudo_b/syn_0151.dat"
+      },
+      {
+        "sample_id": "syn_0152",
+        "binary": "binary/syn_0152.dat",
+        "pseudo_a": "pseudo_a/syn_0152.dat",
+        "pseudo_b": "pseudo_b/syn_0152.dat"
+      },
+      {
+        "sample_id": "syn_0153",
+        "binary": "binary/syn_0153.dat",
+        "pseudo_a": "pseudo_a/syn_0153.dat",
+        "pseudo_b": "pseudo_b/syn_0153.dat"
+      },
+      {
+        "sample_id": "syn_0154",
+        "binary": "binary/syn_0154.dat",
+        "pseudo_a": "pseudo_a/syn_0154.dat",
+        "pseudo_b": "pseudo_b/syn_0154.dat"
+      },
+      {
+        "sample_id": "syn_0155",
+        "binary": "binary/syn_0155.dat",
+        "pseudo_a": "pseudo_a/syn_0155.dat",
+        "pseudo_b": "pseudo_b/syn_0155.dat"
+      },
+      {
+        "sample_id": "syn_0156",
+        "binary": "binary/syn_0156.dat",
+        "pseudo_a": "pseudo_a/syn_0156.dat",
+        "pseudo_b": "pseudo_b/syn_0156.dat"
+      },
+      {
+        "sample_id": "syn_0157",
+        "binary": "binary/syn_0157.dat",
+        "pseudo_a": "pseudo_a/syn_0157.dat",
+        "pseudo_b": "pseudo_b/syn_0157.dat"
+      },
+      {
+        "sample_id": "syn_0158",
+        "binary": "binary/syn_0158.dat",
+        "pseudo_a": "pseudo_a/syn_0158.dat",
+        "pseudo_b": "pseudo_b/syn_0158.dat"
+      },
+      {
+        "sample_id": "syn_0159",
+        "binary": "binary/syn_0159.dat",
+        "pseudo_a": "pseudo_a/syn_0159.dat",
+        "pseudo_b": "pseudo_b/syn_0159.dat"
+      },
+      {
+        "sample_id": "syn_0160",
+        "binary": "binary/syn_0160.dat",
+        "pseudo_a": "pseudo_a/syn_0160.dat",
+        "pseudo_b": "pseudo_b/syn_0160.dat"
+      },
+      {
+        "sample_id": "syn_0161",
+        "binary": "binary/syn_0161.dat",
+        "pseudo_a": "pseudo_a/syn_0161.dat",
+        "pseudo_b": "pseudo_b/syn_0161.dat"
+      },
+      {
+        "sample_id": "syn_0162",
+        "binary": "binary/syn_0162.dat",
+        "pseudo_a": "pseudo_a/syn_0162.dat",
+        "pseudo_b": "pseudo_b/syn_0162.dat"
+      },
+      {
+        "sample_id": "syn_0163",
+        "binary": "binary/syn_0163.dat",
+        "pseudo_a": "pseudo_a/syn_0163.dat",
+        "pseudo_b": "pseudo_b/syn_0163.dat"
+      },
+      {
+        "sample_id": "syn_0164",
+        "binary": "binary/syn_0164.dat",
+        "pseudo_a": "pseudo_a/syn_0164.dat",
+        "pseudo_b": "pseudo_b/syn_0164.dat"
+      },
+      {
+        "sample_id": "syn_0165",
+        "binary": "binary/syn_0165.dat",
+        "pseudo_a": "pseudo_a/syn_0165.dat",
+        "pseudo_b": "pseudo_b/syn_0165.dat"
+      },
+      {
+        "sample_id": "syn_0166",
+        "binary": "binary/syn_0166.dat",
+        "pseudo_a": "pseudo_a/syn_0166.dat",
+        "pseudo_b": "pseudo_b/syn_0166.dat"
+      },
+      {
+        "sample_id": "syn_0167",
+        "binary": "binary/syn_0167.dat",
+        "pseudo_a": "pseudo_a/syn_0167.dat",
+        "pseudo_b": "pseudo_b/syn_0167.dat"
+      },
+      {
+        "sample_id": "syn_0168",
+        "binary": "binary/syn_0168.dat",
+        "pseudo_a": "pseudo_a/syn_0168.dat",
+        "pseudo_b": "pseudo_b/syn_0168.dat"
+      },
+      {
+        "sample_id": "syn_0169",
+        "binary": "binary/syn_0169.dat",
+        "pseudo_a": "pseudo_a/syn_0169.dat",
+        "pseudo_b": "pseudo_b/syn_0169.dat"
+      },
+      {
+        "sample_id": "syn_0170",
+        "binary": "binary/syn_0170.dat",
+        "pseudo_a": "pseudo_a/syn_0170.dat",
+        "pseudo_b": "pseudo_b/syn_0170.dat"
+      },
+      {
+        "sample_id": "syn_0171",
+        "binary": "binary/syn_0171.dat",
+        "pseudo_a": "pseudo_a/syn_0171.dat",
+        "pseudo_b": "pseudo_b/syn_0171.dat"
+      },
+      {
+        "sample_id": "syn_0172",
+        "binary": "binary/syn_0172.dat",
+        "pseudo_a": "pseudo_a/syn_0172.dat",
+        "pseudo_b": "pseudo_b/syn_0172.dat"
+      },
+      {
+        "sample_id": "syn_0173",
+        "binary": "binary/syn_0173.dat",
+        "pseudo_a": "pseudo_a/syn_0173.dat",
+        "pseudo_b": "pseudo_b/syn_0173.dat"
+      },
+      {
+        "sample_id": "syn_0174",
+        "binary": "binary/syn_0174.dat",
+        "pseudo_a": "pseudo_a/syn_0174.dat",
+        "pseudo_b": "pseudo_b/syn_0174.dat"
+      },
+      {
+        "sample_id": "syn_0175",
+        "binary": "binary/syn_0175.dat",
+        "pseudo_a": "pseudo_a/syn_0175.dat",
+        "pseudo_b": "pseudo_b/syn_0175.dat"
+      },
+      {
+        "sample_id": "syn_0176",
+        "binary": "binary/syn_0176.dat",
+        "pseudo_a": "pseudo_a/syn_0176.dat",
+        "pseudo_b": "pseudo_b/syn_0176.dat"
+      },
+      {
+        "sample_id": "syn_0177",
+        "binary": "binary/syn_0177.dat",
+        "pseudo_a": "pseudo_a/syn_0177.dat",
+        "pseudo_b": "pseudo_b/syn_0177.dat"
+      },
+      {
+        "sample_id": "syn_0178",
+        "binary": "binary/syn_0178.dat",
+        "pseudo_a": "pseudo_a/syn_0178.dat",
+        "pseudo_b": "pseudo_b/syn_0178.dat"
+      },
+      {
+        "sample_id": "syn_0179",
+        "binary": "binary/syn_0179.dat",
+        "pseudo_a": "pseudo_a/syn_0179.dat",
+        "pseudo_b": "pseudo_b/syn_0179.dat"
+      }
+    ],
+    "val": [
+      {
+        "sample_id": "syn_0180",
+        "binary": "binary/syn_0180.dat",
+        "clean": "clean/syn_0180.dat"
+      },
+      {
+        "sample_id": "syn_0181",
+        "binary": "binary/syn_0181.dat",
+        "clean": "clean/syn_0181.dat"
+      },
+      {
+        "sample_id": "syn_0182",
+        "binary": "binary/syn_0182.dat",
+        "clean": "clean/syn_0182.dat"
+      },
+      {
+        "sample_id": "syn_0183",
+        "binary": "binary/syn_0183.dat",
+        "clean": "clean/syn_0183.dat"
+      },
+      {
+        "sample_id": "syn_0184",
+        "binary": "binary/syn_0184.dat",
+        "clean": "clean/syn_0184.dat"
+      },
+      {
+        "sample_id": "syn_0185",
+        "binary": "binary/syn_0185.dat",
+        "clean": "clean/syn_0185.dat"
+      },
+      {
+        "sample_id": "syn_0186",
+        "binary": "binary/syn_0186.dat",
+        "clean": "clean/syn_0186.dat"
+      },
+      {
+        "sample_id": "syn_0187",
+        "binary": "binary/syn_0187.dat",
+        "clean": "clean/syn_0187.dat"
+      },
+      {
+        "sample_id": "syn_0188",
+        "binary": "binary/syn_0188.dat",
+        "clean": "clean/syn_0188.dat"
+      },
+      {
+        "sample_id": "syn_0189",
+        "binary": "binary/syn_0189.dat",
+        "clean": "clean/syn_0189.dat"
+      },
+      {
+        "sample_id": "syn_0190",
+        "binary": "binary/syn_0190.dat",
+        "clean": "clean/syn_0190.dat"
+      },
+      {
+        "sample_id": "syn_0191",
+        "binary": "binary/syn_0191.dat",
+        "clean": "clean/syn_0191.dat"
+      },
+      {
+        "sample_id": "syn_0192",
+        "binary": "binary/syn_0192.dat",
+        "clean": "clean/syn_0192.dat"
+      },
+      {
+        "sample_id": "syn_0193",
+        "binary": "binary/syn_0193.dat",
+        "clean": "clean/syn_0193.dat"
+      },
+      {
+        "sample_id": "syn_0194",
+        "binary": "binary/syn_0194.dat",
+        "clean": "clean/syn_0194.dat"
+      },
+      {
+        "sample_id": "syn_0195",
+        "binary": "binary/syn_0195.dat",
+        "clean": "clean/syn_0195.dat"
+      },
+      {
+        "sample_id": "syn_0196",
+        "binary": "binary/syn_0196.dat",
+        "clean": "clean/syn_0196.dat"
+      },
+      {
+        "sample_id": "syn_0197",
+        "binary": "binary/syn_0197.dat",
+        "clean": "clean/syn_0197.dat"
+      },
+      {
+        "sample_id": "syn_0198",
+        "binary": "binary/syn_0198.dat",
+        "clean": "clean/syn_0198.dat"
+      },
+      {
+        "sample_id": "syn_0199",
+        "binary": "binary/syn_0199.dat",
+        "clean": "clean/syn_0199.dat"
+      }
+    ],
+    "test": [
+      {
+        "sample_id": "syn_0200",
+        "binary": "binary/syn_0200.dat",
+        "clean": "clean/syn_0200.dat"
+      },
+      {
+        "sample_id": "syn_0201",
+        "binary": "binary/syn_0201.dat",
+        "clean": "clean/syn_0201.dat"
+      },
+      {
+        "sample_id": "syn_0202",
+        "binary": "binary/syn_0202.dat",
+        "clean": "clean/syn_0202.dat"
+      },
+      {
+        "sample_id": "syn_0203",
+        "binary": "binary/syn_0203.dat",
+        "clean": "clean/syn_0203.dat"
+      },
+      {
+        "sample_id": "syn_0204",
+        "binary": "binary/syn_0204.dat",
+        "clean": "clean/syn_0204.dat"
+      },
+      {
+        "sample_id": "syn_0205",
+        "binary": "binary/syn_0205.dat",
+        "clean": "clean/syn_0205.dat"
+      },
+      {
+        "sample_id": "syn_0206",
+        "binary": "binary/syn_0206.dat",
+        "clean": "clean/syn_0206.dat"
+      },
+      {
+        "sample_id": "syn_0207",
+        "binary": "binary/syn_0207.dat",
+        "clean": "clean/syn_0207.dat"
+      },
+      {
+        "sample_id": "syn_0208",
+        "binary": "binary/syn_0208.dat",
+        "clean": "clean/syn_0208.dat"
+      },
+      {
+        "sample_id": "syn_0209",
+        "binary": "binary/syn_0209.dat",
+        "clean": "clean/syn_0209.dat"
+      },
+      {
+        "sample_id": "syn_0210",
+        "binary": "binary/syn_0210.dat",
+        "clean": "clean/syn_0210.dat"
+      },
+      {
+        "sample_id": "syn_0211",
+        "binary": "binary/syn_0211.dat",
+        "clean": "clean/syn_0211.dat"
+      },
+      {
+        "sample_id": "syn_0212",
+        "binary": "binary/syn_0212.dat",
+        "clean": "clean/syn_0212.dat"
+      },
+      {
+        "sample_id": "syn_0213",
+        "binary": "binary/syn_0213.dat",
+        "clean": "clean/syn_0213.dat"
+      },
+      {
+        "sample_id": "syn_0214",
+        "binary": "binary/syn_0214.dat",
+        "clean": "clean/syn_0214.dat"
+      },
+      {
+        "sample_id": "syn_0215",
+        "binary": "binary/syn_0215.dat",
+        "clean": "clean/syn_0215.dat"
+      },
+      {
+        "sample_id": "syn_0216",
+        "binary": "binary/syn_0216.dat",
+        "clean": "clean/syn_0216.dat"
+      },
+      {
+        "sample_id": "syn_0217",
+        "binary": "binary/syn_0217.dat",
+        "clean": "clean/syn_0217.dat"
+      },
+      {
+        "sample_id": "syn_0218",
+        "binary": "binary/syn_0218.dat",
+        "clean": "clean/syn_0218.dat"
+      },
+      {
+        "sample_id": "syn_0219",
+        "binary": "binary/syn_0219.dat",
+        "clean": "clean/syn_0219.dat"
+      }
+    ]
+  }
+}

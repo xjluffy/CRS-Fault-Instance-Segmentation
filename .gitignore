@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.venv/
+net_result/
+data/dsr_fis/*
+!data/dsr_fis/splits.json
+checkpoints/*.pth
+release-assets/*.zip
